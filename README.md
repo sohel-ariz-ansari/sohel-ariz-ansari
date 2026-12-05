@@ -1,4 +1,4 @@
-👋 Hi, I'm Sohel Ansari
+👋 Hi, I'm Sohel Arif
 
 Angular Frontend Developer | UI/UX Enthusiast | Tech Explorer
 
